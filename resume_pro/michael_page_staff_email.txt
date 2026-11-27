@@ -1,0 +1,170 @@
+
+last_email.
+
+Dear Usmanjon,
+
+Thank you for your time on the call today.
+
+I look forward to sharing your profile with the hiring team.
+
+As mentioned in the call please kindly revise your CV to tailor to the role for the best chance.
+
+I have attached the detailed job description below, please refer to “the requirement section/good to have section” when you tailor your CV. I have also attached an example of a CV (Full-stack Engineer profile) that has been successful with applications in Rakuten, please refer to it when you revise your CV.
+
+Please kindly share your updated CV by the end of the day today since this is a very competitive role.
+
+First_email:
+
+Serina Miyazono <serinamiyazono@michaelpage.co.jp>
+Tue 17 Nov, 08:45 (2 days ago)
+to me
+
+Dear Abduraimov,
+
+ 
+
+I hope you're doing well. I am Serina M. from Michael Page Japan.
+
+My colleague shared that you are currently open to opportunity and I thought this opportunity might be relevant to your background.
+
+ 
+
+I'm currently working on a Data Analyst position with Rakuten's Cyber Security Defense Department, supporting the Security Operations team. This role focuses on analysing operational and monitoring data, building dashboards and reports, identifying process improvement opportunities, and helping stakeholders make data-driven decisions within a cybersecurity environment.
+
+ 
+
+Some key aspects of the role include:
+
+Analyzing operational data and translating findings into actionable business insights
+Building and maintaining dashboards and performance reports
+Gathering and documenting business requirements from technical and non-technical stakeholders
+Supporting process improvement, automation initiatives, and strategic planning
+Working closely with security analysts, engineers, platform teams, and project stakeholders
+ 
+
+The ideal candidate will have:
+
+2-5 years of experience as a Data Analyst, Business Analyst, or similar role
+Experience with data analysis, reporting, dashboards, and process improvement
+Strong stakeholder communication skills
+Working knowledge of SQL
+Experience gathering and documenting business requirements
+Business-level English
+ 
+
+Experience with Tableau, Power BI, Python, Jira, Confluence, Agile methodologies, or cybersecurity/security operations environments would be beneficial but is not required.
+
+ 
+
+If this sounds interesting, I would be happy to discuss the opportunity in more detail and answer any questions you may have.
+
+ 
+
+I look forward to hearing your thoughts.
+
+ 
+
+Kind regards,
+
+Serina M.
+
+ some_email:
+ I wanted to reach out and introduce a new position at Rakuten that I believe could be a strong match for your background.
+ 
+About the role:
+Location: Futako Tamagawa, Tokyo
+Employment Type: Haken (Initial 2-3 month contract, renewed every 3 months with long-term engagement expected)
+Hybrid: 4 days in the office, 1 day remote
+Working hours: 9:00-17:30 (Mon-Fri)
+Holidays: Weekends and public holidays 
+ 
+【Department Overview/ 部署概要】
+At Rakuten, the security and safety of the Group's Internet services are the responsibility of the Cyber Security Defense Department (CSDD). CSDD covers the full System Development Life Cycle (SDLC) and operation security for the services developed inside Rakuten Group, with dedicated security teams and operation centers in key regions worldwide.
+ 
+Within CSDD, the Security Operations team protects the production environment that runs our services. The team monitors and investigates production alerts, builds detections and automation, and responds to incidents, working closely with product and platform development teams.
+ 
+Our mission is to deliver comprehensive cybersecurity by embedding robust security into the design, development and delivery of Rakuten's products for our customers' peace of mind, and protecting Rakuten's production systems for our global ecosystem's operational resilience.
+ 
+【Position Outline/ 依頼概要】
+The Cyber Security Defense Department is seeking a highly motivated and detail-oriented Business / Data Analyst to join the Security Operations team. You will turn production monitoring data into insight: measuring how well the operation detects and responds, finding where analysts' time is spent, and helping the team decide what to improve, automate, or invest in. You will gather requirements for operational and strategic initiatives, translate them into clear, actionable specifications, and build the reports, dashboards, and business cases that support decisions.
+ 
+This role requires strong analytical, communication, and problem-solving skills, and the ability to work effectively with both technical and non-technical stakeholders, including security analysts, detection engineers, and platform teams. You will play a key role in helping the operation run more efficiently and in showing the value of its work.
+ 
+【Responsibilities/ 担当業務】
+Operational Performance Reporting and Insights
+- Define, maintain, and report key metrics for production monitoring and response, such as alert volume, triage time, time to detect and respond, false-positive rate, escalation accuracy, detection coverage, and time saved by automation.
+- Build and maintain reports and dashboards that track operational health and progress against department goals and OKRs.
+- Analyse data from alerting, ticketing, and logging platforms to identify trends, patterns, and root causes of recurring workload, such as noisy alerts or slow handoffs.
+- Monitor data quality and log source health, including ingestion volume, gaps, and cost, and report issues to the owning teams.
+- Turn findings into clear recommendations for managers and leadership.
+ 
+Requirements Elicitation and Process Improvement
+- Elicit, analyse, and document requirements for operational and strategic initiatives through interviews, workshops, and observation of how analysts and engineers work.
+- Translate requirements into clear, testable functional and non-functional specifications, user stories, use cases, and process flows.
+- Document current-state and future-state processes, for example alert triage, shift handoffs, incident response, and playbook use.
+- Identify manual and repetitive work that is a candidate for automation, and measure results before and after changes.
+- Prioritise requirements by risk reduction, effort, feasibility, and alignment with departmental OKRs.
+ 
+Strategy, Planning, and ROI
+- Support the development, communication, and execution of the operation's roadmap and the department's strategic plan.
+- Build ROI and cost-benefit models for proposals such as new data sources, tooling, automation, and staffing, and use them to write well-justified recommendations.
+- Support capacity planning, such as analyst workload, coverage across regions, and on-call load.
+- Track the progress of strategic initiatives, flag roadblocks early, and recommend solutions.
+- Facilitate planning sessions and workshops with key stakeholders.
+Stakeholder Management and Project Support
+- Build and maintain strong working relationships with security analysts, detection engineers, platform and SRE teams, and product teams.
+- Facilitate communication between business and technical teams, and manage stakeholder expectations so everyone stays aligned on goals and priorities.
+- Support project managers through the project lifecycle: planning, execution, monitoring, and documentation.
+- Track team development and training progress and report on it.
+- Ensure strategic and operational considerations are covered in project documentation.
+ 
+必須スキル：
+Education
+- Bachelor's degree in Business Administration, Computer Science, Information Systems, Data Science, or a related field. Equivalent experience is considered.
+ 
+Experience
+- 2+ years of experience as a Business Analyst, Data Analyst, or in a related role.
+- Experience with requirements elicitation, analysis, and documentation.
+- Experience with process modelling and improvement.
+- Experience analysing data and presenting results through reports or dashboards.
+ 
+Skills
+- Strong analytical and problem-solving skills.
+- Excellent written and verbal communication and interpersonal skills, including explaining data to non-technical audiences.
+- Proficiency in Microsoft Office (Word, Excel, PowerPoint, Visio).
+- Working knowledge of SQL or a similar query language, and willingness to learn the query language used by our logging platforms.
+- Familiarity with software development methodologies (for example Agile or Waterfall).
+- Ability to work independently and as part of a team, and to manage multiple tasks and priorities.
+ 
+Knowledge
+- Understanding of business processes and systems.
+- Knowledge of data analysis techniques.
+ 
+希望スキル：
+Education
+- Master's degree in a related field.
+ 
+Experience
+- 5+ years of experience as a Business Analyst or Data Analyst.
+- Experience in cyber security, security operations, IT operations, or service management analytics.
+- Experience working on software development, system implementation, or process automation projects.
+- Experience with Agile methodologies (Scrum, Kanban).
+ 
+Skills
+- Experience with Jira and Confluence, including ticketing and workflow data.
+- Experience with data visualisation tools (for example Tableau or Power BI).
+- Familiarity with programming languages used in data analysis (for example Python or R), and with log query languages such as KQL.
+- Strong understanding of business risk management principles and the ability to turn data into meaningful insights.
+- Certification in Business Analysis (for example CBAP or CCBA).
+ 
+Knowledge
+- Understanding of data modelling and database design.
+- Basic understanding of security operations concepts, such as alert triage, incident response, and detection.
+ 
+Language Skills:
+Japanese: None
+English: Business Level
+
+Please reply to this email and let me know if you are interested and we can discuss in more details.
+ 
+Looking forward to hearing from you, hope you enjoy the rest of your day.

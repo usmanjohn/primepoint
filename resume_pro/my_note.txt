@@ -1,0 +1,7 @@
+I am risk analyst and full stack developer with Django. apart from building dashboards, I work closely with Antifraud and Compliance operations within our bank. Also, I am familiar with business processes with Visuo, for explaining what we do in easier terms and visuals as well. 
+I automate premade templates reports and include it in the django-dashboard so stakeholders and collegues save time. But also I bring world-level approaches and create new reports, such as vintage, dpd, etc at Kapitalbank. Project: Kapital Risk Dashboard; Language: English, Russian 
+I take care of dashboard, therefore it is behaviur, who can login, what ports etc to defend the cyberattacks to steal the data or SQL injection. Tech: Python, Django, Oracle, Excel, Visuo
+At dasan, I did cost analysis for order requests, (SOP or SOR or something like that I remember), also made a automated template that simulates the price as you change some parts etc. Tech: Python, Excel, PowerBI etc: Languages: Engilsh, Korean
+At Shinhan accounting corporation, I translated excel made templates into python, and built a dashboard that automates the report generation. Reports were leasing report, insurance report, etc. Main tech was Python, Django, Excel, PostgreSQL, Tableau: Project: KISolution Dashboard; Languages: Korean, English
+At State Tax Committee: We did risk analysis of tax avoidance and tax fraud, trying to prevent the leakage.  Also I did way bill relsease process. Tech: Excel, PostgreSQL: Languages: Uzbek, Russian 
+At ALokabank: You know that. 
