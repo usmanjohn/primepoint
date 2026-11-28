@@ -17,8 +17,8 @@
 - Migrations: `python manage.py makemigrations && python manage.py migrate`
 
 ## Deployment
-- Deployed on railways through github repo. Railway's own deploy step (`railway.toml`
-  startCommand) only runs `migrate` + a couple of `attach_exam_audio` calls — it does
+- Deployed on railways through github repo. Railway's own deploy step (`start.sh`,
+  via the Procfile) only runs `migrate` + a couple of `attach_exam_audio` calls — it does
   **NOT** run any bulk-content import command. Pushing to GitHub alone never gets new
   tutorials/lessons/stories/drills into the live DB.
 - **Whenever a bulk-content task finishes (tutorials, examprep lessons, Corner stories,
@@ -1044,15 +1044,14 @@ about who reads the channel. Read `telegrambot/README.md` before touching it.
   `TELEGRAM_BOT_TOKEN` and `SITE_URL` must be set on it too.
 - ⚠️ **Every service starts through `start.sh`, which branches on the `ROLE` variable**
   (`ROLE=cron` on the cron service → `telegram_daily`; unset on `web` → migrate + serve).
-  `railway.toml` can name only one start command and Railway's config file beats the
-  dashboard, so a cron service on the default config starts **gunicorn** and sits there as
+  The repo can name only one start command (the toml did; now the Procfile does), so a cron service on the default config starts **gunicorn** and sits there as
   a second web server, posting nothing and never exiting — which also swallows the next
   day's trigger. That silenced the channel from 2026-09-02 to 2026-09-07. Never set
   `ROLE=cron` on `web`. The schedule stays in the dashboard (`0 3 * * *` = 08:00 Tashkent).
-- ⚠️ **Railway config-as-code, `railway.toml` included, stops working 2026-12-01.** Before
-  then, move both services to dashboard settings: Custom Start Command `bash start.sh`,
-  Build Command `python manage.py collectstatic --noinput`, builder Nixpacks — then delete
-  `railway.toml`. `start.sh` itself does not change.
+- ✅ **`railway.toml` was deleted 2026-11-28** (Railway stopped reading config-as-code
+  2026-12-01). The `Procfile` is now `web: bash start.sh` — Nixpacks' fallback for both
+  services — and `start.sh` runs `collectstatic` itself (it used to be the toml's build
+  command). Each service's dashboard Custom Start Command should also be `bash start.sh`.
 - Railway's **private network is not up when a cron container starts**, so `telegram_daily`
   waits for the DB before working; otherwise it dies on `postgres.railway.internal`.
 - ⛔ Never add user tracking / account linking to this bot without being asked: the user

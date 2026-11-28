@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # The one entry point for every Railway service built from this repo.
 #
-# WHY A SCRIPT. Railway's config file beats the dashboard, and railway.toml has
-# to name exactly one startCommand — so the cron service inherited the web
-# server's. It woke at its scheduled minute, ran migrate + attach_exam_audio +
+# WHY A SCRIPT. A repo can name only one start command for all its services
+# (railway.toml did, until 2026-12-01; now the Procfile does) — so the cron
+# service once inherited the web server's. It woke at its scheduled minute, ran migrate + attach_exam_audio +
 # gunicorn, and sat there as a second website: nothing posted to Telegram, and
 # because gunicorn never exits, the next day's trigger had nothing to fire into.
 # (Diagnosed 2026-09-07 from its own log: "Listening at: http://0.0.0.0:8080".)
@@ -13,9 +13,12 @@
 #   service "primepoint" (the cron)  ROLE=cron   → one Telegram run, then exit
 #   service "web"        (the site)  ROLE unset  → migrate, attach audio, serve
 #
-# Config-as-code is deprecated and stops working 2026-12-01. When that day comes
-# this script does not change: paste `bash start.sh` into each service's
-# Custom Start Command in the dashboard and delete railway.toml.
+# railway.toml was retired on 2026-11-28 (Railway stopped reading config-as-code
+# on 2026-12-01). Two things now point here, so either one is enough:
+#   - the Procfile (`web: bash start.sh`) — Nixpacks' fallback for EVERY service;
+#   - each service's Custom Start Command in the dashboard: `bash start.sh`.
+# collectstatic used to be railway.toml's build command; it now runs below, at
+# web start, so the site's styles never depend on a dashboard field.
 set -euo pipefail
 
 if [ "${ROLE:-web}" = "cron" ]; then
@@ -24,6 +27,7 @@ if [ "${ROLE:-web}" = "cron" ]; then
     exec python manage.py telegram_daily
 fi
 
+python manage.py collectstatic --noinput
 python manage.py migrate --noinput
 
 for n in 1 2 3 4 5 6 7 8 9 10; do

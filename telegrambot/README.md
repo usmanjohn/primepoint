@@ -67,8 +67,8 @@ The cron service in this project is the one confusingly named **`primepoint`**
 billed only for the seconds a run takes.
 
 **Both services start through `start.sh`, which branches on `ROLE`.**
-`railway.toml` can name only one start command, and Railway's config file beats
-the dashboard — so a cron service on the default config wakes at its minute, runs
+The repo can name only one start command for every service (`railway.toml` did
+until 2026-11-28; now the `Procfile` does) — so a cron service on the default config wakes at its minute, runs
 migrate + attach_exam_audio + **gunicorn**, and sits there as a second web server,
 posting nothing and never exiting. That is exactly what it did every day from
 2026-09-02 until 2026-09-07; its own log ends with `Listening at:
@@ -87,13 +87,13 @@ The schedule stays in that service's **Settings → Cron Schedule** (`0 3 * * *`
 ⚠️ **Never set `ROLE=cron` on `web`** — the website would stop serving and post to
 Telegram instead.
 
-⚠️ **Config-as-code is deprecated and stops working 2026-12-01**, `railway.toml`
-included. When that day comes, `start.sh` does not change: paste `bash start.sh`
-into each service's **Custom Start Command** in the dashboard, set the Build
-Command to `python manage.py collectstatic --noinput` and the builder to Nixpacks,
-then delete `railway.toml`. (Check `web`'s dashboard fields before you do —
-as of 2026-09-07 its Build Command held a stray `migrate && gunicorn …`, harmless
-only because the config file was overriding it.)
+✅ **`railway.toml` was deleted on 2026-11-28** (Railway stopped reading
+config-as-code on 2026-12-01). The `Procfile` is now `web: bash start.sh`, the
+fallback for both services, and `start.sh` runs `collectstatic` itself. Each
+service's dashboard **Custom Start Command** should also say `bash start.sh`, and
+its **Build Command** must be empty or `python manage.py collectstatic --noinput` —
+as of 2026-09-07 `web`'s held a stray `migrate && gunicorn …`, which would hang
+every build now that no config file overrides it.
 
 Variables: the cron service needs its own `DATABASE_URL`, `TELEGRAM_BOT_TOKEN`
 and `SITE_URL`. **A cron service does not inherit the web service's variables.**
